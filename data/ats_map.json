@@ -14,7 +14,7 @@
  "AUTO1 Group": {
   "ats": "smartrecruiters",
   "slug": "auto1",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Ableton": {
   "ats": null,
@@ -31,7 +31,7 @@
  "Aeyde": {
   "ats": "personio",
   "slug": "aeyde",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Agile Robots": {
   "ats": null,
@@ -48,17 +48,17 @@
  "Alteos": {
   "ats": "personio",
   "slug": "alteos",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Anthropic": {
   "ats": "greenhouse",
   "slug": "anthropic",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "AppLike Group": {
   "ats": "ashby",
   "slug": "applike-group",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Appcast": {
   "ats": null,
@@ -67,12 +67,12 @@
  "Augustus": {
   "ats": "ashby",
   "slug": "augustus",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Avi Medical": {
   "ats": "greenhouse",
   "slug": "avimedical",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Axel Springer": {
   "ats": null,
@@ -85,7 +85,7 @@
  "Babbel": {
   "ats": "ashby",
   "slug": "babbel",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Back Market": {
   "ats": null,
@@ -98,12 +98,12 @@
  "Bigpoint": {
   "ats": "personio",
   "slug": "bigpoint",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Black Forest Labs": {
   "ats": "ashby",
   "slug": "black-forest-labs",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Blinkist": {
   "ats": null,
@@ -112,12 +112,12 @@
  "Bonial": {
   "ats": "recruitee",
   "slug": "bonial",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Brainlab": {
   "ats": "smartrecruiters",
   "slug": "brainlab",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Bryter": {
   "ats": null,
@@ -126,12 +126,12 @@
  "Buena": {
   "ats": "ashby",
   "slug": "buena",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Buynomics": {
   "ats": "greenhouse",
   "slug": "buynomics",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "CLOUDYRION": {
   "ats": null,
@@ -144,7 +144,7 @@
  "Capmo": {
   "ats": "personio",
   "slug": "capmo",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Cargoboard": {
   "ats": null,
@@ -153,7 +153,7 @@
  "Celonis": {
   "ats": "greenhouse",
   "slug": "celonis",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Check24": {
   "ats": null,
@@ -170,7 +170,7 @@
  "Clera": {
   "ats": "ashby",
   "slug": "Clera",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Cloud&Heat": {
   "ats": null,
@@ -191,52 +191,52 @@
  "Cognite": {
   "ats": "greenhouse",
   "slug": "cognite",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Contentful": {
   "ats": "greenhouse",
   "slug": "contentful",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Cosuno": {
   "ats": "ashby",
   "slug": "cosuno",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Crytek": {
   "ats": "lever",
   "slug": "crytek",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Databricks": {
   "ats": "greenhouse",
   "slug": "databricks",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Datadog": {
   "ats": "greenhouse",
   "slug": "datadog",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "DeepL": {
   "ats": "ashby",
   "slug": "deepl",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "DeepSpin": {
   "ats": "smartrecruiters",
   "slug": "deepspin",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Delivery Hero": {
   "ats": "smartrecruiters",
   "slug": "DeliveryHero",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Doctolib": {
   "ats": "ashby",
   "slug": "doctolib",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Doctorly": {
   "ats": null,
@@ -261,12 +261,12 @@
  "Ecoworks": {
   "ats": "greenhouse",
   "slug": "ecoworks",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Enpal": {
   "ats": "ashby",
   "slug": "enpal",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Enter": {
   "ats": null,
@@ -275,17 +275,17 @@
  "Eurowings Digital": {
   "ats": "personio",
   "slug": "eurowings-digital",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Everphone": {
   "ats": "personio",
   "slug": "everphone",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "FINN": {
   "ats": "lever",
   "slug": "finn",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "FISHLABS (Deep Silver)": {
   "ats": null,
@@ -294,7 +294,7 @@
  "FSC Global Development": {
   "ats": "personio",
   "slug": "fsc",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Fashion Cloud": {
   "ats": null,
@@ -303,7 +303,7 @@
  "Feather": {
   "ats": "personio",
   "slug": "feather",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Finanzguru": {
   "ats": null,
@@ -320,12 +320,12 @@
  "Fonio": {
   "ats": "ashby",
   "slug": "fonio",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Forto": {
   "ats": "ashby",
   "slug": "forto",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Freeletics": {
   "ats": null,
@@ -334,17 +334,17 @@
  "Freenow": {
   "ats": "greenhouse",
   "slug": "freenow",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "GetYourGuide": {
   "ats": "ashby",
   "slug": "getyourguide",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Gigs": {
   "ats": "ashby",
   "slug": "gigs",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Goodgame Studios": {
   "ats": null,
@@ -353,7 +353,7 @@
  "Grover": {
   "ats": "greenhouse",
   "slug": "grover",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "HAWK:AI": {
   "ats": null,
@@ -370,12 +370,12 @@
  "HelloFresh": {
   "ats": "greenhouse",
   "slug": "hellofresh",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Helsing": {
   "ats": "greenhouse",
   "slug": "helsing",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Hey Car": {
   "ats": null,
@@ -396,12 +396,12 @@
  "Holidu": {
   "ats": "ashby",
   "slug": "holidu",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Holoplot": {
   "ats": "personio",
   "slug": "holoplot",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "HomeToGo": {
   "ats": null,
@@ -410,7 +410,7 @@
  "IONOS": {
   "ats": "greenhouse",
   "slug": "ionos",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Idealo": {
   "ats": null,
@@ -419,22 +419,22 @@
  "InnoGames": {
   "ats": "lever",
   "slug": "innogames",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Inovex": {
   "ats": "recruitee",
   "slug": "inovex",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Invia": {
   "ats": "personio",
   "slug": "invia",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Isar Aerospace": {
   "ats": "greenhouse",
   "slug": "isaraerospace",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "JUCR": {
   "ats": null,
@@ -443,7 +443,7 @@
  "JetBrains": {
   "ats": "greenhouse",
   "slug": "jetbrains",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Jimdo": {
   "ats": null,
@@ -460,12 +460,12 @@
  "KONUX": {
   "ats": "greenhouse",
   "slug": "konux",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Kaia Health": {
   "ats": "smartrecruiters",
   "slug": "kaiahealth",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Kaufland e-commerce": {
   "ats": null,
@@ -486,12 +486,12 @@
  "Knowunity": {
   "ats": "ashby",
   "slug": "knowunity",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Kolibri Games": {
   "ats": "lever",
   "slug": "kolibrigames",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Kontist": {
   "ats": null,
@@ -504,7 +504,7 @@
  "Langdock": {
   "ats": "ashby",
   "slug": "langdock",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Langfuse": {
   "ats": null,
@@ -521,27 +521,27 @@
  "Limehome": {
   "ats": "recruitee",
   "slug": "limehome",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Luminovo": {
   "ats": "ashby",
   "slug": "luminovo",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "MILES Mobility": {
   "ats": "personio",
   "slug": "miles-mobility",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "MOIA": {
   "ats": "greenhouse",
   "slug": "moia",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Magazino": {
   "ats": "personio",
   "slug": "magazino",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Mambu": {
   "ats": null,
@@ -554,22 +554,22 @@
  "Marvel Fusion": {
   "ats": "greenhouse",
   "slug": "marvelfusion",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Merantix": {
   "ats": "personio",
   "slug": "merantix",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Mercanis": {
   "ats": "personio",
   "slug": "mercanis",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Mercura": {
   "ats": "ashby",
   "slug": "mercura",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Micropsi Industries": {
   "ats": null,
@@ -578,7 +578,7 @@
  "Miro": {
   "ats": "greenhouse",
   "slug": "realtimeboardglobal",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Mistral AI": {
   "ats": null,
@@ -595,7 +595,7 @@
  "Moss": {
   "ats": "ashby",
   "slug": "moss",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Motius": {
   "ats": null,
@@ -612,7 +612,7 @@
  "N26": {
   "ats": "greenhouse",
   "slug": "n26",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Native Instruments": {
   "ats": null,
@@ -621,12 +621,12 @@
  "NavVis": {
   "ats": "greenhouse",
   "slug": "navvis",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Nelly": {
   "ats": "ashby",
   "slug": "nelly",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Neura Robotics": {
   "ats": null,
@@ -639,12 +639,12 @@
  "Omio": {
   "ats": "smartrecruiters",
   "slug": "omio",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Onebrief": {
   "ats": "ashby",
   "slug": "onebrief",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Onefootball": {
   "ats": null,
@@ -653,17 +653,17 @@
  "OpenAI": {
   "ats": "ashby",
   "slug": "openai",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Orbem": {
   "ats": "ashby",
   "slug": "orbem",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Ostrom": {
   "ats": "ashby",
   "slug": "ostrom",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "PAIR Finance": {
   "ats": null,
@@ -672,7 +672,7 @@
  "Payrails": {
   "ats": "ashby",
   "slug": "payrails",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Penta": {
   "ats": null,
@@ -681,22 +681,22 @@
  "Perk": {
   "ats": "ashby",
   "slug": "Perk",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Personio": {
   "ats": "personio",
   "slug": "personio",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Pflegix": {
   "ats": "personio",
   "slug": "pflegix",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Phlair": {
   "ats": "ashby",
   "slug": "phlair",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Planet": {
   "ats": null,
@@ -709,17 +709,17 @@
  "Plantix": {
   "ats": "recruitee",
   "slug": "plantix",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Pliant": {
   "ats": "ashby",
   "slug": "pliant",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Prime Intellect": {
   "ats": "ashby",
   "slug": "primeintellect",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Productsup": {
   "ats": null,
@@ -732,7 +732,7 @@
  "Proxima Fusion": {
   "ats": "ashby",
   "slug": "proxima-fusion",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Qdrant": {
   "ats": null,
@@ -745,7 +745,7 @@
  "Raisin": {
   "ats": "greenhouse",
   "slug": "raisin",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Rasa": {
   "ats": null,
@@ -758,7 +758,7 @@
  "Rebuy": {
   "ats": "recruitee",
   "slug": "rebuy",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Reflex Aerospace": {
   "ats": null,
@@ -767,7 +767,7 @@
  "ResearchGate": {
   "ats": "lever",
   "slug": "researchgate",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Riverty": {
   "ats": null,
@@ -776,7 +776,7 @@
  "RobCo": {
   "ats": "ashby",
   "slug": "robco",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Ryte": {
   "ats": null,
@@ -793,17 +793,17 @@
  "Scout24": {
   "ats": "greenhouse",
   "slug": "scout24",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Secfix": {
   "ats": "ashby",
   "slug": "secfix",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Sereact": {
   "ats": "ashby",
   "slug": "sereact",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Sevdesk": {
   "ats": null,
@@ -816,7 +816,7 @@
  "SimScale": {
   "ats": "greenhouse",
   "slug": "simscale",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Smartclip": {
   "ats": null,
@@ -837,7 +837,7 @@
  "Spreadgroup": {
   "ats": "recruitee",
   "slug": "spreadgroup",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Spryker": {
   "ats": null,
@@ -846,22 +846,22 @@
  "Staffbase": {
   "ats": "greenhouse",
   "slug": "staffbase",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Statista": {
   "ats": "ashby",
   "slug": "statista",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Stripe": {
   "ats": "greenhouse",
   "slug": "stripe",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "SumUp": {
   "ats": "greenhouse",
   "slug": "sumup",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Sunfire": {
   "ats": null,
@@ -870,7 +870,7 @@
  "Superchat": {
   "ats": "greenhouse",
   "slug": "superchat",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Superhuman": {
   "ats": null,
@@ -883,7 +883,7 @@
  "Tacto": {
   "ats": "ashby",
   "slug": "tacto",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Tado": {
   "ats": null,
@@ -892,12 +892,12 @@
  "Talon.One": {
   "ats": "greenhouse",
   "slug": "talonone",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Tandem": {
   "ats": "personio",
   "slug": "tandem",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Taxdoo": {
   "ats": null,
@@ -910,12 +910,12 @@
  "The Exploration Company": {
   "ats": "ashby",
   "slug": "the-exploration-company",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Thermondo": {
   "ats": "personio",
   "slug": "thermondo",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "ToolTime": {
   "ats": null,
@@ -924,17 +924,17 @@
  "Tourlane": {
   "ats": "ashby",
   "slug": "tourlane",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Trade Republic": {
   "ats": "greenhouse",
   "slug": "traderepublicbank",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Twentyfour Industries": {
   "ats": "personio",
   "slug": "twentyfour-industries",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Uberall": {
   "ats": null,
@@ -951,12 +951,12 @@
  "Unzer": {
   "ats": "lever",
   "slug": "unzer",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Upvest": {
   "ats": "ashby",
   "slug": "upvest",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Usercentrics": {
   "ats": null,
@@ -977,12 +977,12 @@
  "Wandelbots": {
   "ats": "personio",
   "slug": "wandelbots",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Wayve": {
   "ats": "ashby",
   "slug": "wayve",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Wefox": {
   "ats": null,
@@ -991,12 +991,12 @@
  "Westwing": {
   "ats": "personio",
   "slug": "westwing",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Wooga": {
   "ats": "greenhouse",
   "slug": "wooga",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Workmotion": {
   "ats": null,
@@ -1009,7 +1009,7 @@
  "Xentral": {
   "ats": "lever",
   "slug": "xentral",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "YAGER": {
   "ats": null,
@@ -1022,12 +1022,12 @@
  "Zeit AI": {
   "ats": "ashby",
   "slug": "zeit-ai",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Zenjob": {
   "ats": "ashby",
   "slug": "zenjob",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "Zolar": {
   "ats": null,
@@ -1036,7 +1036,7 @@
  "adjoe": {
   "ats": "ashby",
   "slug": "adjoe",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "akeno": {
   "ats": null,
@@ -1045,12 +1045,12 @@
  "allbranded": {
   "ats": "personio",
   "slug": "allbranded",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "arculus": {
   "ats": "personio",
   "slug": "arculus",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "atlantic.vc ventures": {
   "ats": null,
@@ -1063,7 +1063,7 @@
  "comstruct": {
   "ats": "ashby",
   "slug": "comstruct",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "deepset": {
   "ats": null,
@@ -1072,17 +1072,17 @@
  "enmacc": {
   "ats": "greenhouse",
   "slug": "enmacc",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "epilot": {
   "ats": "recruitee",
   "slug": "epilot",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "hexafarms": {
   "ats": "personio",
   "slug": "hexafarms",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "justDice": {
   "ats": null,
@@ -1095,7 +1095,7 @@
  "lemon.markets": {
   "ats": "ashby",
   "slug": "lemon-markets",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "planqc": {
   "ats": null,
@@ -1104,11 +1104,11 @@
  "synvert": {
   "ats": "personio",
   "slug": "synvert",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  },
  "trivago": {
   "ats": "greenhouse",
   "slug": "trivago",
-  "checked": "2026-12-05"
+  "checked": "2026-12-06"
  }
 }
